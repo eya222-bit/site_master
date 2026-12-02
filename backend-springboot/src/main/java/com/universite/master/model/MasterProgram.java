@@ -39,6 +39,8 @@ public class MasterProgram {
     private double mentionBonus = 0.75;
     private double repeatPenalty = 1.00;
 
+    @Column(name = "is_open")
+    @com.fasterxml.jackson.annotation.JsonProperty("isOpen")
     private boolean open = true;
     private boolean published = false;
 

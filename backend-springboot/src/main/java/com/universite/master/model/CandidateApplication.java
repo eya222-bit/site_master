@@ -40,6 +40,7 @@ public class CandidateApplication {
     private int choiceOrder = 1;
     private Double interviewScore;
     private Double computedScore;
+    @Column(name = "candidate_rank")
     private Integer rank;
 
     @Enumerated(EnumType.STRING)
