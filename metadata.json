@@ -1,0 +1,6 @@
+{
+  "name": "Conception Inscription Master",
+  "description": "Dossier interactif de conception logicielle et modélisation UML pour une plateforme de candidature et d'inscription en Master.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
